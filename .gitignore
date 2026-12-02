@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Machine Learning
+*.pkl
+*.joblib
+
+# Android Studio
+.gradle/
+.idea/
+local.properties
+**/build/
+captures/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
